@@ -1,0 +1,138 @@
+[
+  {
+    "id": "exam-jee-main-2027-s1",
+    "url": "https://jeemain.nta.nic.in",
+    "finalUrl": "https://jeemain.nta.nic.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:37:45.630Z"
+  },
+  {
+    "id": "exam-ugc-net-dec-2026",
+    "url": "https://ugcnet.nta.ac.in",
+    "finalUrl": "https://ugcnet.nta.ac.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:37:45.942Z"
+  },
+  {
+    "id": "exam-cmat-2027",
+    "url": "https://cmat.nta.nic.in",
+    "finalUrl": "https://cmat.nta.nic.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:37:46.310Z"
+  },
+  {
+    "id": "exam-cuet-pg-2027",
+    "url": "https://cuet.nta.nic.in",
+    "finalUrl": "https://cuet.nta.nic.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:37:46.541Z"
+  },
+  {
+    "id": "exam-school-design-entrances-2027",
+    "url": "https://exams.nta.ac.in",
+    "finalUrl": "https://exams.nta.ac.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:37:46.786Z"
+  },
+  {
+    "id": "exam-military-schools-rimc-rms-2026",
+    "url": "https://rimc.gov.in",
+    "finalUrl": null,
+    "httpStatus": null,
+    "ok": false,
+    "checkedAt": "2026-12-13T15:37:47.082Z"
+  },
+  {
+    "id": "exam-neet-ug-2027",
+    "url": "https://neet.nta.nic.in",
+    "finalUrl": "https://neet.nta.nic.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:07.103Z"
+  },
+  {
+    "id": "sch-nsp-2026-27-general",
+    "url": "https://scholarships.gov.in",
+    "finalUrl": "https://scholarships.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:07.250Z"
+  },
+  {
+    "id": "sch-post-matric-sc-st-obc-minority",
+    "url": "https://scholarships.gov.in",
+    "finalUrl": "https://scholarships.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:07.653Z"
+  },
+  {
+    "id": "sch-cbse-single-girl-child-2027",
+    "url": "https://www.cbse.gov.in",
+    "finalUrl": "https://www.cbse.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:08.061Z"
+  },
+  {
+    "id": "skill-swayam-nptel",
+    "url": "https://swayam.gov.in",
+    "finalUrl": "https://swayam.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:08.156Z"
+  },
+  {
+    "id": "skill-india-digital-hub-datapack",
+    "url": "https://skillindiadigital.gov.in",
+    "finalUrl": "https://www.skillindiadigital.gov.in//",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:08.255Z"
+  },
+  {
+    "id": "intern-pm-naps-apprenticeship",
+    "url": "https://apprenticeshipindia.gov.in",
+    "finalUrl": "http://www.apprenticeshipindia.gov.in//",
+    "httpStatus": 400,
+    "ok": false,
+    "checkedAt": "2026-12-13T15:38:08.535Z"
+  },
+  {
+    "id": "intern-pm-internship-scheme",
+    "url": "https://pminternship.mca.gov.in",
+    "finalUrl": "https://pminternship.mca.gov.in/",
+    "httpStatus": 404,
+    "ok": false,
+    "checkedAt": "2026-12-13T15:38:08.899Z"
+  },
+  {
+    "id": "portal-national-career-service",
+    "url": "https://www.ncs.gov.in",
+    "finalUrl": "https://ncs.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:09.096Z"
+  },
+  {
+    "id": "portal-digilocker",
+    "url": "https://www.digilocker.gov.in",
+    "finalUrl": "https://www.digilocker.gov.in/",
+    "httpStatus": 200,
+    "ok": true,
+    "checkedAt": "2026-12-13T15:38:09.370Z"
+  },
+  {
+    "id": "portal-pm-vidyalaxmi",
+    "url": "https://pmvidyalaxmi.gov.in",
+    "finalUrl": null,
+    "httpStatus": null,
+    "ok": false,
+    "checkedAt": "2026-12-13T15:38:09.425Z"
+  }
+]
