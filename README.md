@@ -32,7 +32,7 @@ A bilingual (English / Hindi) opportunity gateway built to help students across 
   &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a>
   &nbsp;·&nbsp;
-  <a href="#getting-started">Setup</a>
+  <a href="#tech-stack">Tech Stack</a>
 </p>
 
 </div>
@@ -92,16 +92,3 @@ Students often hear about scholarships and national schemes through word of mout
 - **Frontend:** React 18, Vite 5, Tailwind CSS 3 (`Inter` & `Noto Sans Devanagari`)
 - **State & Utilities:** Browser `localStorage`, Node 18+ link verification script (`scripts/check-links.js`)
 - **Hosting:** Vercel (`vercel.json`)
-
----
-
-## Getting Started
-
-```bash
-git clone https://github.com/ayato737/avsar-the-gateway-to-opportunities.git
-cd avsar-the-gateway-to-opportunities
-npm install
-npm run dev
-```
-
-Run `npm run check-links` with Node 18+ to verify official URLs and refresh `link-report.json`.
