@@ -13,7 +13,7 @@
 A bilingual (English / Hindi) opportunity gateway built to help students across India discover verified entrance exams, national scholarships, free skill courses, and stipend internships without middlemen.
 
 <p>
-  <a href="https://avsar-the-gateway-to-opportunities.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-avsar--the--gateway--to--opportunities.vercel.app-FF671F?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://the-avsar.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-the--avsar.vercel.app-FF671F?style=for-the-badge" alt="Live Demo" /></a>
 </p>
 
 <p>
@@ -24,7 +24,7 @@ A bilingual (English / Hindi) opportunity gateway built to help students across 
 </p>
 
 <p>
-  <a href="https://avsar-the-gateway-to-opportunities.vercel.app"><strong>Launch Live Prototype →</strong></a>
+  <a href="https://the-avsar.vercel.app"><strong>Launch Live Prototype →</strong></a>
   &nbsp;·&nbsp;
   <a href="#overview">Overview</a>
   &nbsp;·&nbsp;
