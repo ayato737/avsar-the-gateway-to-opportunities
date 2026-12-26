@@ -1,85 +1,107 @@
-# Avsar (अवसर) — The Gateway to Opportunities
+<div align="center">
 
-Avsar is a bilingual (English / Hindi) web application built to help students across India discover verified government-backed competitive exams, national scholarships, free skill programmes, and stipend apprenticeships/internships without middlemen or fake fee portals.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/logo/avsar-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./docs/logo/avsar-logo-light.svg" />
+  <img alt="Avsar logo" src="./docs/logo/avsar-logo-light.svg" width="88" />
+</picture>
+
+# Avsar (अवसर)
+
+**The Gateway to Opportunities.**
+
+A bilingual (English / Hindi) opportunity gateway built to help students across India discover verified entrance exams, national scholarships, free skill courses, and stipend internships without middlemen.
+
+<p>
+  <a href="https://avsar-the-gateway-to-opportunities.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-avsar--the--gateway--to--opportunities.vercel.app-FF671F?style=for-the-badge" alt="Live Demo" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-18-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18" />
+  <img src="https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 3" />
+  <img src="https://img.shields.io/badge/Vercel-Deployed-0B2545?style=flat-square&logo=vercel&logoColor=white" alt="Vercel Deployed" />
+</p>
+
+<p>
+  <a href="https://avsar-the-gateway-to-opportunities.vercel.app"><strong>Launch Live Prototype →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#overview">Overview</a>
+  &nbsp;·&nbsp;
+  <a href="#key-features">Features</a>
+  &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a>
+  &nbsp;·&nbsp;
+  <a href="#getting-started">Setup</a>
+</p>
+
+</div>
+
+---
+
+## Overview
+
+Students often hear about scholarships and national schemes through word of mouth, miss closing dates, or struggle with scattered portals and unfamiliar forms.
+
+**Avsar** brings verified opportunities into one clear, bilingual interface. Every listing surfaces official source links, live deadline status, and deterministic rule-by-rule eligibility checks with zero middlemen.
+
+> **Prototype scope:** Avsar is a client-side frontend prototype powered by an embedded catalog (`EMBEDDED_OPPORTUNITIES`) and local browser persistence (`localStorage`), with no backend database, user authentication server, or automated live portal scraping.
+
+---
 
 ## Key Features
 
-- **100% Deterministic "Am I eligible?" Checker (`evaluateEligibility`)**: Evaluates student profiles (`age`, `educationLevel`, `stream`, `category`, `gender`, `incomeRange`, `state`) strictly against structured notice fields (`Not specified in notice` when omitted), shows a rule-by-rule `✓` / `✗` breakdown, persists required-document checkboxes in `localStorage`, and links to the official notice.
-- **Live Deadlines & Link Verification**: Dynamically computes active, closing-soon (`<= 7` days), unconfirmed, and expired statuses from deadline dates; hides expired items by default behind a **Show expired** toggle; flags stale verifications (`> 30` days); and disables dead Apply links using `link_status` from `scripts/check-links.js`.
-- **Why Avsar Overview**: Highlights external cited research alongside live statistics computed directly from the opportunity catalog.
-- **5-Stage Application Tracker**: Kanban pipeline (`Saved`, `Preparing`, `Applied`, `Result Awaited`, `Done`) with personal notes, document readiness tracking, Google Calendar links, and `.ics` calendar downloads.
-- **JEE Main 2026 & NEET UG 2026 Predictors**: Shift-wise marks-to-percentile and All India Rank estimators with category qualifying cutoff comparisons and saved score estimates.
-- **Notice Explainer & "Is this real?" Checker**: Rule-based heuristic screening for WhatsApp forwards, phishing domains, suspicious fee demands, and 5-bullet official circular summaries.
-- **Bilingual UI & Theme Support**: Instant English / Hindi (`हिंदी`) toggle and Light / Dark mode across desktop and mobile viewports.
+| Feature | What it provides |
+| --- | --- |
+| **Deterministic Eligibility Checker** | Evaluates age, education, stream, category, gender, income, and state directly against notice fields, marking unspecified rules cleanly instead of guessing. |
+| **Live Deadlines & Link Health** | Computes active, closing-soon, unconfirmed, and expired statuses; hides expired listings behind a toggle; and flags unreachable links checked via `scripts/check-links.js`. |
+| **Application Tracker & Checklists** | 5-stage Kanban workflow (`Saved` → `Done`) with persistent document checklists, personal notes, and `.ics` calendar downloads. |
+| **Exam Predictors & Fraud Guard** | Interactive JEE Main 2026 & NEET UG 2026 estimators alongside a rule-based notice authenticity screener in English and Hindi. |
 
-## Project Structure
+---
 
-```text
-avsar-eligibility/
-├── index.html                  # Vite HTML entry point
-├── package.json                # Scripts & React/Vite/Tailwind dependencies
-├── postcss.config.js           # PostCSS configuration
-├── tailwind.config.js          # Navy / Saffron / Tiranga Tailwind theme
-├── vercel.json                 # Vercel Vite deployment configuration
-├── link-report.json            # Latest official link verification report
-├── scripts/
-│   └── check-links.js          # Zero-dependency Node 18+ URL checker
-└── src/
-    ├── main.jsx                # React 18 mount + evaluateEligibility self-tests
-    ├── App.jsx                 # Application state, auth/profile, and modal routing
-    ├── index.css               # Tailwind layers & custom glass/tricolour utilities
-    ├── data/
-    │   ├── i18n.js             # English & Hindi translation strings
-    │   ├── opportunities.js    # Structured official opportunity records
-    │   ├── predictors.js       # JEE Main & NEET UG interpolation tables
-    │   └── scamSamples.js      # Heuristic rules & sample circulars
-    ├── utils/
-    │   ├── dates.js            # Live deadline parsing, urgency, and .ics helpers
-    │   ├── eligibility.js      # evaluateEligibility, evaluateMatch & test suite
-    │   ├── search.js           # Fuzzy Levenshtein multi-field search
-    │   └── storage.js          # Safe localStorage helpers & tracker stages
-    └── components/
-        ├── AppFooter.jsx       # Footer + computed Data health status line
-        ├── Badges.jsx          # StatusBadge, OfficialApplyAction & TrustBadge
-        ├── DashboardView.jsx   # Authenticated discovery & deadline feed
-        ├── Icons.jsx           # Inline SVG Icon registry & HighlightText
-        ├── LandingPageView.jsx # Hero, Why Avsar, Predictor & category overview
-        ├── Modals.jsx          # Eligibility, Auth, Preview, Verify & Report modals
-        ├── Navbar.jsx          # Navigation, search dropdown & deadline bell alerts
-        ├── NoticeExplainerView.jsx
-        ├── OpportunityCard.jsx
-        ├── Predictors.jsx
-        ├── SearchAndFilters.jsx
-        ├── TrackerView.jsx
-        └── WhyAvsarSection.jsx
-```
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/01-landing-page.png" alt="Avsar landing page" width="100%" />
+      <br /><sub><strong>Landing page</strong> — bilingual hero, search bar, and research summary</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/02-discovery-dashboard.png" alt="Opportunity discovery dashboard" width="100%" />
+      <br /><sub><strong>Discovery dashboard</strong> — search, filter chips, and verified cards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/03-eligibility-checker.png" alt="Deterministic eligibility checker modal" width="100%" />
+      <br /><sub><strong>Eligibility checker</strong> — rule-by-rule breakdown and document list</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/04-application-tracker.png" alt="Populated application tracker" width="100%" />
+      <br /><sub><strong>Application tracker</strong> — 5-stage pipeline with persistent checklists</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+- **Frontend:** React 18, Vite 5, Tailwind CSS 3 (`Inter` & `Noto Sans Devanagari`)
+- **State & Utilities:** Browser `localStorage`, Node 18+ link verification script (`scripts/check-links.js`)
+- **Hosting:** Vercel (`vercel.json`)
+
+---
 
 ## Getting Started
 
-**Prerequisites**: Node.js `18+` and `npm`.
-
 ```bash
-# Install dependencies
+git clone https://github.com/ayato737/avsar-the-gateway-to-opportunities.git
+cd avsar-the-gateway-to-opportunities
 npm install
-
-# Start development server
 npm run dev
-
-# Build production bundle (outputs to dist/)
-npm run build
-
-# Preview production bundle locally
-npm run preview
 ```
 
-## Official Link Verification
-
-Check all `official_url` entries in `src/data/opportunities.js` (10s timeout, `HEAD` with `GET` fallback, follows redirects) and regenerate `link-report.json`:
-
-```bash
-npm run check-links
-```
-
-## Deployment on Vercel
-
-This repository includes `vercel.json` pre-configured for Vite (`npm run build` -> `dist/`). Import the repository in Vercel or deploy directly with the Vercel CLI (`vercel --prod`).
+Run `npm run check-links` with Node 18+ to verify official URLs and refresh `link-report.json`.
